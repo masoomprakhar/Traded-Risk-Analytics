@@ -53,8 +53,8 @@ Demonstrates how quantitative risk teams build and monitor VaR models to comply 
 ## 👨‍💻 Author
 **Prakhar Singh**  
 *Risk Analytics | Python | Quantitative Modeling*  
-📧 Email: prakhar@example.com *(replace with your real email)*  
-🔗 GitHub: [https://github.com/yourusername](https://github.com/yourusername)
+📧 Email: prakhar@example.com *(singhprakhar375@gmail.com)*  
+🔗 GitHub: [https://github.com/yourusername](https://github.com/masoomprakhar)
 
 ---
 ⭐ **If you found this project insightful, consider giving it a star on GitHub!**
